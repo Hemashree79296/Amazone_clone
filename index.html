@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Premium Clone -Shopping Experience</title>
+    <meta name="description"
+        content="Experience the next generation of online shopping with our Amazon Premium Clone featuring 3D animations and stunning UI.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" family="Outfit"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Amazon</span><span class="logo-plus">plus</span>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search premium products...">
+                <button class="search-btn">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor"
+                            d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-item">Sign In</a>
+                <a href="#" class="nav-item">Returns</a>
+                <a href="#" class="cart-icon">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor"
+                            d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z" />
+                    </svg>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="animate-up">Exclusive Collection</h1>
+                <p class="animate-up delay-1">Explore our curated selection of premium electronics and accessories.</p>
+                <button class="cta-btn animate-up delay-2">Shop Now</button>
+            </div>
+            <div class="hero-3d-container animate-fade">
+                <!-- 3D floating object placeholder or interactive area -->
+                <div class="floating-card" id="hero-tilt">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=1000"
+                        alt="Premium Headphones" class="hero-img">
+                    <div class="glass-tag">Limited Edition</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products">
+            <h2 class="section-title">Featured Products</h2>
+            <div class="product-grid" id="product-list">
+                <!-- Products will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2025 Amazon Plus. All rights reserved. Stunning 3D Experience.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
